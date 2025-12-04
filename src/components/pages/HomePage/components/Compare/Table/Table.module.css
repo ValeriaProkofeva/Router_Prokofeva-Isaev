@@ -1,0 +1,57 @@
+.TableCont {
+    width: 90vw;
+    margin: 0 auto;
+    padding: 25px 0px 25px 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.TableRow {
+    display: flex;
+    width: 90vw;
+    margin: 0 auto;
+    padding: 24px 0px 24px 0px;
+    margin: 0 auto;
+    border-top: 1px solid gray;
+}
+
+.Tabletxt {
+    width: 45vw;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif; 
+}
+
+.TableImg {
+    width: 19px;
+}
+
+.TableImgCont {
+    display: flex;
+    width: 60vw;
+    margin: 0 auto;
+    gap: 400px;
+}
+
+.TablePriceCont {
+    display: flex;
+    width: 60vw;
+    margin: 0 auto;
+    gap: 340px;
+}
+
+.TablePrice{
+    color: white;
+    font-size: 24px;
+    font-weight: 500;
+    font-family: "Inter", sans-serif; 
+    width: 80px;
+}
+
+span{
+    color: rgba(255, 255, 255, 0.541);
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif; 
+}

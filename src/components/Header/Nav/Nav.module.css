@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.Navig{
+    padding-top: 60px;
+    width: 1260px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Navs{
+    font-size: 15px ;
+    font-family: "Inter", sans-serif;   
+    color: #ffffff75;
+    display: flex;
+    flex-direction: row;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    list-style-type:none;
+}
+
+.Butens{
+    width: 110px;
+}
+a{
+color: #ffffff75;
+}
+a :hover{
+    color: #ffffff;
+}

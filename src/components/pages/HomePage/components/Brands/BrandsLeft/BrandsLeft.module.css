@@ -1,0 +1,7 @@
+.Left{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    background-color: #1C1C1E;
+    padding-top: 80px;
+}

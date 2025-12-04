@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.ContSect{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    text-align: right;
+    width: 255px;
+    gap: 5px;
+}
+.zag{
+    font-size: 18px;
+    font-family: "Inter", sans-serif;
+    color: white;
+}
+.sectxt{
+    font-size: 12px;
+    font-family: "Inter", sans-serif;
+    color: #A0A1A8;
+}
+
+.imgSect{
+    width: 38px;
+    height: 38px;
+    margin-bottom: 5px;
+}

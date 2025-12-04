@@ -1,0 +1,21 @@
+.Buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 240px;
+    align-items: center;
+    margin-left: 870px;
+    width: 625px;
+    margin-bottom: 60px;
+}
+.Button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #6FDBD4;
+    color: black;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 15px 24px;
+    border-radius: 135px;
+    cursor:context-menu;
+}

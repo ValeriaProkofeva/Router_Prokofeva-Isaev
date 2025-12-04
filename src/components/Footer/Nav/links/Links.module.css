@@ -1,0 +1,61 @@
+.Block{
+    padding-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    width: 1720px;
+    margin: 0 auto;
+    color: #ffffff;
+    height: 370px;
+}
+.Left{
+    display: flex;
+    flex-direction: column;
+}
+.Credit{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 28px;
+}
+.ONE{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 16px;
+}
+.Span{
+    color: #1FC6BB;
+}
+.Debit{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: 28px;
+}
+.FAQ{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 16px;
+}
+.Contacts{
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+}
+.Links{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 16px;
+}
+.Logo{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 13px;
+}
+.Img{
+    width: 250px;
+    height: 60px;
+}

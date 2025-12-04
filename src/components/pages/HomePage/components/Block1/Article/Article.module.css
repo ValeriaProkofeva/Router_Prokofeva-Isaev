@@ -1,0 +1,37 @@
+.Cont {
+    width: 100vw;
+    height: 900px;
+    background-color: #1C1C1E;
+    z-index: 1;
+}
+
+.Back {
+    width: 100vw;
+    height: 800px;
+    z-index: 10;
+    position: absolute;
+    justify-content: center;
+    padding-top: 270px;
+    display: flex;
+}
+
+.Sections {
+    max-width: 80%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+.Artic {
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+}
+
+.ArticRight {
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+}

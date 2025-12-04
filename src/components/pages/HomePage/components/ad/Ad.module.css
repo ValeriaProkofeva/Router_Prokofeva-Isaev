@@ -1,0 +1,62 @@
+.Inner {
+    width: 1240px;
+    height: 410px;
+    border-radius: 20px;
+    background-image: url(/img/AdBack.png);
+    margin: 0 auto;
+    justify-content: end;
+    flex-direction: column;
+}
+
+.Info {
+    display: flex;
+    padding: 210px 60px;
+}
+
+.Text {
+    font-size: 36px;
+    display: flex;
+    flex-direction: column;
+}
+
+.Texts {
+    font-size: 56px;
+    color: #ffffff;
+}
+
+.Textz {
+    font-size: 18px;
+}
+
+.Links {
+    display: flex;
+    gap: 23px;
+    margin-left: 200px;
+}
+
+.Link {
+    display: flex;
+    width: 185px;
+    height: 60px;
+    background-color: #ffffff;
+    padding: 11px;
+    gap: 12px;
+    border-radius: 15px;
+    margin-top: 60px;
+}
+
+.LinkText {
+    color: black;
+    font-size: 12px;
+    line-height: 130%;
+}
+
+.Img {
+    width: 25px;
+    height: 27px;
+}
+
+.Name {
+    font-size: 22px;
+    color: black;
+}

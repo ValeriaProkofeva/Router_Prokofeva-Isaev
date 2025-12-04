@@ -1,0 +1,9 @@
+.BrandsImg{
+    width: 600px;
+    height: 90%;
+}
+
+.Right{
+    display: flex;
+    align-items: center;
+}

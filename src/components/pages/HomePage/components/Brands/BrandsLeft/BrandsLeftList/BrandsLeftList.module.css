@@ -1,0 +1,7 @@
+.LeftSection{
+    background-color: #1C1C1E;
+   
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}

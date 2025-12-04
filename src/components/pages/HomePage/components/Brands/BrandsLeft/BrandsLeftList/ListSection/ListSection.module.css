@@ -1,0 +1,40 @@
+.Section{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 486px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.514);
+}
+
+.SectionH1{
+    width: 330px;
+    color: white;
+    font-size: 20px;
+    font-family: "Inter", sans-serif; 
+    font-weight: 500;
+}
+
+.SectionP{
+    width: 486px;
+    color: white;
+    font-size: 14px;
+    font-family: "Inter", sans-serif; 
+    
+}
+
+.SectionH1Gray{
+    width: 330px;
+    color: rgba(255, 255, 255, 0.514);
+    font-size: 20px;
+    font-family: "Inter", sans-serif; 
+    font-weight: 500;
+}
+
+.SectionPGray{
+    width: 486px;
+   color: rgba(255, 255, 255, 0.514);
+    font-size: 14px;
+    font-family: "Inter", sans-serif; 
+    
+}

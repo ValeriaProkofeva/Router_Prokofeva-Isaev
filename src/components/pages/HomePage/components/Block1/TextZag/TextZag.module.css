@@ -1,0 +1,23 @@
+.Txt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;  
+}
+.account{
+    padding-top: 150px;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    color: #6FDBD4;
+    margin-bottom: 15px;
+}
+
+.nohidden{
+    font-size: 30px;
+    font-family: "Inter", sans-serif;
+    color: white;
+}
+
+span{
+    font-weight: 600;
+}

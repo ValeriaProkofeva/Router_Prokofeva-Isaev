@@ -1,0 +1,7 @@
+.Group{
+    width: 1240px;
+    margin: 0 auto;
+    gap: 50px;
+    display: flex;
+    margin-top: 60px;
+}
